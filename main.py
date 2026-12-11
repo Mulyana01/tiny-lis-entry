@@ -1,5 +1,5 @@
 import os;from bisect import*
-g=os.getenv;i=g('MAKEFUN_INPUT_DIR','/input');o=g('MAKEFUN_OUTPUT_DIR','/output');f=os.listdir(i)[0];a=map(int,open(i+'/'+f).read().split());r=''
+g=os.getenv;i=g('MAKEFUN_INPUT_DIR','/input');o=g('MAKEFUN_OUTPUT_DIR','/output');f=os.listdir(i)[0];a=map(int,open(i+'/'+f).read().split());r=""
 for _ in[0]*next(a):
  t=[]
  for _ in[0]*next(a):
